@@ -23,7 +23,7 @@ on:
         type: string
       decrypted_youtube_url:
         description: "Direct URL of the decrypted YouTube IPA"
-        default: ""
+        default: "https://armconverter.com/decryptedappstore/download/544007664/com.google.ios.youtube/21.49.5?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxNDQ4NTI3NCIsImlhdCI6MTc5NzA0OTg3MCwiZXhwIjoxNzk3MDYwNjcwLCJhcHBpZCI6NTQ0MDA3NjY0LCJhcHB2ZXIiOiIyMS40OS41In0.ABHytwQVh3aRJuKltiwbnCv2oK0X2EX2rl1zExk065Q"
         required: true
         type: string
       bundle_id:
